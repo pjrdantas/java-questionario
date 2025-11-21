@@ -1,0 +1,147 @@
+Listagem de caminhos de pasta
+O n£mero de s‚rie do volume ‚ C0000100 2EC2:27B3
+C:.
+|   .classpath
+|   .project
+|   dependency-reduced-pom.xml
+|   estrutura_pastas.txt
+|   pom.xml
+|   README.md
+|   
++---.settings
+|       org.eclipse.core.resources.prefs
+|       org.eclipse.jdt.apt.core.prefs
+|       org.eclipse.jdt.core.prefs
+|       org.eclipse.m2e.core.prefs
+|       
++---src
+|   +---main
+|   |   +---java
+|   |   |   \---com
+|   |   |       \---questionario
+|   |   |           |   Main.java
+|   |   |           |   
+|   |   |           +---anagram
+|   |   |           |       AnagramGenerator.java
+|   |   |           |       
+|   |   |           +---batch
+|   |   |           |       BatchPerformanceExample.java
+|   |   |           |       
+|   |   |           +---design
+|   |   |           |       ThirdPartyAdapterExample.java
+|   |   |           |       
+|   |   |           +---equals
+|   |   |           |       EqualsExample.java
+|   |   |           |       
+|   |   |           +---plant
+|   |   |           |       PlantService.java
+|   |   |           |       
+|   |   |           +---sql
+|   |   |           |       SafeSQLExample.java
+|   |   |           |       SQLExecutor.java
+|   |   |           |       
+|   |   |           \---user
+|   |   |                   UserService.java
+|   |   |                   
+|   |   \---resources
+|   |       \---META-INF
+|   |               MANIFEST.MF
+|   |               
+|   \---test
+|       +---java
+|       |   \---com
+|       |       \---questionario
+|       |           +---anagram
+|       |           |       AnagramGeneratorTest.java
+|       |           |       
+|       |           +---plant
+|       |           |       PlantServiceTest.java
+|       |           |       
+|       |           \---user
+|       |                   UserServiceTest.java
+|       |                   
+|       \---resources
+\---target
+    |   java-questionario-1.0-SNAPSHOT.jar
+    |   original-java-questionario-1.0-SNAPSHOT.jar
+    |   
+    +---classes
+    |   +---com
+    |   |   \---questionario
+    |   |       |   Main.class
+    |   |       |   
+    |   |       +---anagram
+    |   |       |       AnagramGenerator.class
+    |   |       |       
+    |   |       +---batch
+    |   |       |       BatchPerformanceExample.class
+    |   |       |       
+    |   |       +---design
+    |   |       |       ThirdPartyAdapterExample$ExternalPayment.class
+    |   |       |       ThirdPartyAdapterExample$PaymentAdapter.class
+    |   |       |       ThirdPartyAdapterExample$PaymentProcessor.class
+    |   |       |       ThirdPartyAdapterExample.class
+    |   |       |       
+    |   |       +---equals
+    |   |       |       EqualsExample.class
+    |   |       |       
+    |   |       +---plant
+    |   |       |       PlantService$Plant.class
+    |   |       |       PlantService.class
+    |   |       |       
+    |   |       +---sql
+    |   |       |       SafeSQLExample.class
+    |   |       |       SQLExecutor.class
+    |   |       |       
+    |   |       \---user
+    |   |               UserService$User.class
+    |   |               UserService.class
+    |   |               
+    |   \---META-INF
+    |       |   MANIFEST.MF
+    |       |   
+    |       \---maven
+    |           \---com.questionario
+    |               \---java-questionario
+    |                       pom.properties
+    |                       pom.xml
+    |                       
+    +---generated-sources
+    |   \---annotations
+    +---generated-test-sources
+    |   \---test-annotations
+    +---maven-archiver
+    |       pom.properties
+    |       
+    +---maven-status
+    |   \---maven-compiler-plugin
+    |       +---compile
+    |       |   \---default-compile
+    |       |           createdFiles.lst
+    |       |           inputFiles.lst
+    |       |           
+    |       \---testCompile
+    |           \---default-testCompile
+    |                   createdFiles.lst
+    |                   inputFiles.lst
+    |                   
+    +---surefire-reports
+    |       com.questionario.anagram.AnagramGeneratorTest.txt
+    |       com.questionario.plant.PlantServiceTest.txt
+    |       com.questionario.user.UserServiceTest.txt
+    |       TEST-com.questionario.anagram.AnagramGeneratorTest.xml
+    |       TEST-com.questionario.plant.PlantServiceTest.xml
+    |       TEST-com.questionario.user.UserServiceTest.xml
+    |       
+    \---test-classes
+        \---com
+            \---questionario
+                +---anagram
+                |       AnagramGeneratorTest.class
+                |       
+                +---plant
+                |       PlantServiceTest.class
+                |       
+                \---user
+                        UserServiceTest.class
+                        

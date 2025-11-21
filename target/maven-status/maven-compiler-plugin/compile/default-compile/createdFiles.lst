@@ -1,0 +1,14 @@
+com\questionario\design\ThirdPartyAdapterExample.class
+com\questionario\sql\SafeSQLExample.class
+com\questionario\plant\PlantService$Plant.class
+com\questionario\design\ThirdPartyAdapterExample$ExternalPayment.class
+com\questionario\design\ThirdPartyAdapterExample$PaymentAdapter.class
+com\questionario\sql\SQLExecutor.class
+com\questionario\plant\PlantService.class
+com\questionario\user\UserService.class
+com\questionario\anagram\AnagramGenerator.class
+com\questionario\equals\EqualsExample.class
+com\questionario\Main.class
+com\questionario\batch\BatchPerformanceExample.class
+com\questionario\user\UserService$User.class
+com\questionario\design\ThirdPartyAdapterExample$PaymentProcessor.class
